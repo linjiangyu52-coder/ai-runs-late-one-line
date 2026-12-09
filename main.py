@@ -12,11 +12,12 @@ Run it:
 import os
 import sys
 
-# The excuse: the calendar says the assistant is already here, so the
-# assistant waits at home for itself to show up. One sentence, one line.
+# The excuse: the assistant tried to be responsible about being late by
+# training a replacement to cover for it, and the handover itself ran
+# over. One sentence, one line.
 EXCUSE = (
-    "Sorry I'm late \u2014 my calendar marked me present, "
-    "so I stayed home waiting for myself to arrive."
+    "Sorry I'm late \u2014 I spent the morning training my replacement "
+    "to cover for me being late, and the handover ran over."
 )
 
 
