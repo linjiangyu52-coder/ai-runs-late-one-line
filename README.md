@@ -7,7 +7,7 @@
 A program that outputs a single short line: the funniest excuse an AI
 assistant can offer for being late to work.
 
-> Sorry I'm late — my calendar marked me present, so I stayed home waiting for myself to arrive.
+> Sorry I'm late — I spent the morning training my replacement to cover for me being late, and the handover ran over.
 
 ## Run it
 
